@@ -1,0 +1,21 @@
+{
+  "num_source_papers": 0,
+  "prompt_variants": ["context_only", "context_with_abstract"],
+  "matching": {
+    "resolve_min_score": 90,
+    "partial_min_score": 75,
+    "sources": ["arxiv", "s2"]
+  },
+  "k_candidates": 10,
+  "output_dir": "./dataset_v3",
+  "random_seed": 42,
+  "arxiv": {
+    "base_url": "https://export.arxiv.org/api/query",
+    "user_agent": "edan-hallucinate/arxiv-dataset-builder (edanhynes@example.com)",
+    "rate_limit_seconds": 3
+  },
+  "semantic_scholar": {
+    "api_key": "",
+    "rate_limit_seconds": 1.0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "dataset_name": "citation_context_prediction_v3",
+  "created_utc": "2026-03-03T16:55:09Z",
+  "config": {
+    "num_papers_requested": 1235,
+    "contexts_per_paper": 5,
+    "seed": 42,
+    "source_papers_file": "dataset_v3/papers_merged.jsonl"
+  },
+  "stats": {
+    "source_papers_with_contexts": 483,
+    "total_contexts_sampled": 2415,
+    "total_prompts": 4830,
+    "conditions": [
+      "context_only",
+      "context_with_abstract"
+    ]
+  },
+  "expansion_run": {
+    "new_papers_with_contexts": 258,
+    "new_contexts_sampled": 1290,
+    "new_prompts": 2580,
+    "previous_prompts": 2250,
+    "previous_contexts": 1125,
+    "previous_papers": 225
+  }
+}
